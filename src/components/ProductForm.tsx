@@ -28,7 +28,7 @@ export function ProductForm({
     if (editingProduct) {
       setFormData({
         nombre: editingProduct.nombre,
-        descripcion: editingProduct.descripcion,
+        descripcion: editingProduct.descripcion || "",
         precio: String(editingProduct.precio),
         categoria: editingProduct.categoria,
       });
